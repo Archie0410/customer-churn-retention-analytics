@@ -1,0 +1,6 @@
+risk_segment,churn_rate,customer_count,avg_tenure,avg_monthly_charges
+High Risk: Low Tenure + Month-to-Month,0.56,571,6.5,55.23
+High Risk: Payment Method + High Charges,0.53,448,30.55,83.03
+High Risk: Month-to-Month + High Charges,0.52,336,41.71,89.88
+High Risk: Month-to-Month + Electronic Check,0.45,774,42.0,44.93
+High Risk: Very Low Tenure,0.39,662,3.49,45.41
